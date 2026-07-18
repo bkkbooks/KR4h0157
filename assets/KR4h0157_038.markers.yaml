@@ -351,6 +351,7 @@ markers:
   - {type: line-break, offset: 1068, content: '', id: KR4h0157_WYG_038-5a02}
   - {type: substitution, offset: 1070, original: 熈, replacement: 熙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17668}}
   - {type: punctuation, offset: 1082, content: (, id: KR4h0157_krp_038-bkkpn1}
+  - {type: voice, offset: 1082, length: 16, name: note, id: n1}
   - {type: punctuation, offset: 1089, content: /, id: KR4h0157_krp_038-bkkpn2}
   - {type: punctuation, offset: 1096, content: ), id: KR4h0157_krp_038-bkkpn3}
   - {type: 'kr:newline', offset: 1096, content: '
@@ -1766,6 +1767,7 @@ markers:
   - {type: line-break, offset: 5915, content: '', id: KR4h0157_WYG_038-21b08}
   - {type: indent, offset: 5915, content: 　　, id: KR4h0157_krp_038-bkkind57}
   - {type: punctuation, offset: 5919, content: (, id: KR4h0157_krp_038-bkkpn7}
+  - {type: voice, offset: 5919, length: 6, name: note, id: n2}
   - {type: punctuation, offset: 5922, content: /, id: KR4h0157_krp_038-bkkpn8}
   - {type: punctuation, offset: 5925, content: ), id: KR4h0157_krp_038-bkkpn9}
   - {type: 'kr:newline', offset: 5925, content: '
@@ -1802,6 +1804,7 @@ markers:
   - {type: line-break, offset: 5984, content: '', id: KR4h0157_WYG_038-22a06}
   - {type: indent, offset: 5984, content: 　　, id: KR4h0157_krp_038-bkkind59}
   - {type: punctuation, offset: 5987, content: (, id: KR4h0157_krp_038-bkkpn10}
+  - {type: voice, offset: 5987, length: 3, name: note, id: n3}
   - {type: punctuation, offset: 5989, content: /, id: KR4h0157_krp_038-bkkpn11}
   - {type: punctuation, offset: 5990, content: ), id: KR4h0157_krp_038-bkkpn12}
   - {type: 'kr:newline', offset: 5990, content: '
@@ -2031,4 +2034,4 @@ markers:
 
       ', id: KR4h0157_krp_038-bkkkrnewl431}
   back: []
-hash: sha256:cd3f23bb219099ca4aefbac49a027ba3917d629d095769c5676918686bd840ef
+hash: sha256:fa73639d4881e73b7b687b6cbf133a7e40eff3cbdb431eb5ee6d1400c80e5d67

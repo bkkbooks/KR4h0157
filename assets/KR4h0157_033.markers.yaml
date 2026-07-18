@@ -187,6 +187,7 @@ markers:
       ', id: KR4h0157_krp_033-bkkkrnewl36}
   - {type: line-break, offset: 540, content: '', id: KR4h0157_WYG_033-3a01}
   - {type: punctuation, offset: 547, content: (, id: KR4h0157_krp_033-bkkpn1}
+  - {type: voice, offset: 547, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 549, content: /, id: KR4h0157_krp_033-bkkpn2}
   - {type: punctuation, offset: 551, content: ), id: KR4h0157_krp_033-bkkpn3}
   - {type: 'kr:newline', offset: 551, content: '
@@ -1266,6 +1267,7 @@ markers:
   - {type: line-break, offset: 4262, content: '', id: KR4h0157_WYG_033-15b03}
   - {type: substitution, offset: 4269, original: 将, replacement: 將, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16985}}
   - {type: punctuation, offset: 4276, content: (, id: KR4h0157_krp_033-bkkpn4}
+  - {type: voice, offset: 4276, length: 9, name: note, id: n2}
   - {type: punctuation, offset: 4281, content: /, id: KR4h0157_krp_033-bkkpn5}
   - {type: punctuation, offset: 4285, content: ), id: KR4h0157_krp_033-bkkpn6}
   - {type: 'kr:newline', offset: 4285, content: '
@@ -1293,6 +1295,7 @@ markers:
       ', id: KR4h0157_krp_033-bkkkrnewl268}
   - {type: line-break, offset: 4357, content: '', id: KR4h0157_WYG_033-15b08}
   - {type: punctuation, offset: 4374, content: (, id: KR4h0157_krp_033-bkkpn7}
+  - {type: voice, offset: 4374, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 4376, content: /, id: KR4h0157_krp_033-bkkpn8}
   - {type: punctuation, offset: 4378, content: ), id: KR4h0157_krp_033-bkkpn9}
   - {type: 'kr:newline', offset: 4380, content: '
@@ -1325,11 +1328,13 @@ markers:
       ', id: KR4h0157_krp_033-bkkkrnewl274}
   - {type: line-break, offset: 4442, content: '', id: KR4h0157_WYG_033-16a05}
   - {type: punctuation, offset: 4444, content: (, id: KR4h0157_krp_033-bkkpn10}
+  - {type: voice, offset: 4444, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 4446, content: /, id: KR4h0157_krp_033-bkkpn11}
   - {type: punctuation, offset: 4448, content: ), id: KR4h0157_krp_033-bkkpn12}
   - {type: substitution, offset: 4450, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: substitution, offset: 4453, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 4461, content: (, id: KR4h0157_krp_033-bkkpn13}
+  - {type: voice, offset: 4461, length: 3, name: note, id: n5}
   - {type: punctuation, offset: 4463, content: /, id: KR4h0157_krp_033-bkkpn14}
   - {type: punctuation, offset: 4464, content: ), id: KR4h0157_krp_033-bkkpn15}
   - {type: 'kr:newline', offset: 4466, content: '
@@ -1386,6 +1391,7 @@ markers:
   - {type: line-break, offset: 4650, content: '', id: KR4h0157_WYG_033-16b08}
   - {type: substitution, offset: 4663, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 4664, content: (, id: KR4h0157_krp_033-bkkpn16}
+  - {type: voice, offset: 4664, length: 10, name: note, id: n6}
   - {type: punctuation, offset: 4669, content: /, id: KR4h0157_krp_033-bkkpn17}
   - {type: punctuation, offset: 4674, content: ), id: KR4h0157_krp_033-bkkpn18}
   - {type: 'kr:newline', offset: 4674, content: '
@@ -2269,6 +2275,7 @@ markers:
   - {type: substitution, offset: 7250, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
   - {type: punctuation, offset: 7257, content: (, id: KR4h0157_krp_033-bkkpn19}
   - {type: substitution, offset: 7257, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
+  - {type: voice, offset: 7257, length: 10, name: note, id: n7}
   - {type: substitution, offset: 7261, original: 昇, replacement: 升, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16205}}
   - {type: punctuation, offset: 7262, content: /, id: KR4h0157_krp_033-bkkpn20}
   - {type: punctuation, offset: 7267, content: ), id: KR4h0157_krp_033-bkkpn21}
@@ -2519,6 +2526,7 @@ markers:
       ', id: KR4h0157_krp_033-bkkkrnewl520}
   - {type: line-break, offset: 7952, content: '', id: KR4h0157_WYG_033-29b08}
   - {type: punctuation, offset: 7959, content: (, id: KR4h0157_krp_033-bkkpn22}
+  - {type: voice, offset: 7959, length: 16, name: note, id: n8}
   - {type: punctuation, offset: 7967, content: /, id: KR4h0157_krp_033-bkkpn23}
   - {type: substitution, offset: 7968, original: 㫖, replacement: 旨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0003}}
   - {type: punctuation, offset: 7975, content: ), id: KR4h0157_krp_033-bkkpn24}
@@ -2545,6 +2553,7 @@ markers:
       ', id: KR4h0157_krp_033-bkkkrnewl525}
   - {type: line-break, offset: 8012, content: '', id: KR4h0157_WYG_033-30a04}
   - {type: punctuation, offset: 8016, content: (, id: KR4h0157_krp_033-bkkpn25}
+  - {type: voice, offset: 8016, length: 3, name: note, id: n9}
   - {type: punctuation, offset: 8018, content: /, id: KR4h0157_krp_033-bkkpn26}
   - {type: substitution, offset: 8018, original: 横, replacement: 橫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20786}}
   - {type: punctuation, offset: 8019, content: ), id: KR4h0157_krp_033-bkkpn27}
@@ -2655,6 +2664,7 @@ markers:
   - {type: line-break, offset: 8339, content: '', id: KR4h0157_WYG_033-31a08}
   - {type: substitution, offset: 8356, original: 𤣥, replacement: 玄, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0001}}
   - {type: punctuation, offset: 8358, content: (, id: KR4h0157_krp_033-bkkpn28}
+  - {type: voice, offset: 8358, length: 8, name: note, id: n10}
   - {type: punctuation, offset: 8360, content: /, id: KR4h0157_krp_033-bkkpn29}
   - {type: punctuation, offset: 8362, content: ), id: KR4h0157_krp_033-bkkpn30}
   - {type: 'kr:newline', offset: 8362, content: '
@@ -2794,6 +2804,7 @@ markers:
       ', id: KR4h0157_krp_033-bkkkrnewl577}
   - {type: line-break, offset: 8766, content: '', id: KR4h0157_WYG_033-33a02}
   - {type: punctuation, offset: 8773, content: (, id: KR4h0157_krp_033-bkkpn34}
+  - {type: voice, offset: 8773, length: 19, name: note, id: n11}
   - {type: punctuation, offset: 8783, content: /, id: KR4h0157_krp_033-bkkpn35}
   - {type: substitution, offset: 8785, original: 朶, replacement: 朵, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20784}}
   - {type: punctuation, offset: 8792, content: ), id: KR4h0157_krp_033-bkkpn36}
@@ -2807,6 +2818,7 @@ markers:
       ', id: KR4h0157_krp_033-bkkkrnewl579}
   - {type: line-break, offset: 8803, content: '', id: KR4h0157_WYG_033-33a04}
   - {type: punctuation, offset: 8810, content: (, id: KR4h0157_krp_033-bkkpn37}
+  - {type: voice, offset: 8810, length: 6, name: note, id: n12}
   - {type: punctuation, offset: 8813, content: /, id: KR4h0157_krp_033-bkkpn38}
   - {type: punctuation, offset: 8816, content: ), id: KR4h0157_krp_033-bkkpn39}
   - {type: 'kr:newline', offset: 8827, content: '
@@ -3076,6 +3088,7 @@ markers:
   - {type: line-break, offset: 9626, content: '', id: KR4h0157_WYG_033-36a08}
   - {type: substitution, offset: 9643, original: 帯, replacement: 帶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20706}}
   - {type: punctuation, offset: 9644, content: (, id: KR4h0157_krp_033-bkkpn40}
+  - {type: voice, offset: 9644, length: 1, name: note, id: n13}
   - {type: punctuation, offset: 9645, content: /, id: KR4h0157_krp_033-bkkpn41}
   - {type: punctuation, offset: 9645, content: ), id: KR4h0157_krp_033-bkkpn42}
   - {type: 'kr:newline', offset: 9645, content: '
@@ -3236,6 +3249,7 @@ markers:
       ', id: KR4h0157_krp_033-bkkkrnewl669}
   - {type: line-break, offset: 10084, content: '', id: KR4h0157_WYG_033-38a04}
   - {type: punctuation, offset: 10104, content: (, id: KR4h0157_krp_033-bkkpn43}
+  - {type: voice, offset: 10104, length: 12, name: note, id: n14}
   - {type: punctuation, offset: 10105, content: /, id: KR4h0157_krp_033-bkkpn44}
   - {type: punctuation, offset: 10106, content: ), id: KR4h0157_krp_033-bkkpn45}
   - {type: 'kr:newline', offset: 10106, content: '
@@ -3305,4 +3319,4 @@ markers:
 
       ', id: KR4h0157_krp_033-bkkkrnewl683}
   back: []
-hash: sha256:9e1f54110e96f63f5b5a553afcaeefbcc1fa3a0de862b0ae2dc003ab02e8377a
+hash: sha256:20a0a4dbf81be5d9133fb6c2ec74b2ef44eb89739e5d76853a88fa231790e39d
